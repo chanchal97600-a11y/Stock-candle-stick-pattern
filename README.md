@@ -1,0 +1,1 @@
+# Stock-candle-stick-pattern
